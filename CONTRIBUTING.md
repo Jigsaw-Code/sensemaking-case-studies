@@ -1,6 +1,6 @@
 # Contributing to sensemaking-case-studies
 
-This repository is **archival and read-only**. It preserves the historical code used for the **What Could BG Be?** and **We the People** case studies for transparency and replication purposes, and is not accepting pull requests, issues, or external contributions.
+This repository is **archival and read-only**. It preserves the historical code used for the **What Could BG Be?**, **We the People**, and **Chattanooga Civic Dialogue** case studies for transparency and replication purposes, and is not accepting pull requests, issues, or external contributions.
 
 For active development and the latest Sensemaking AI pipeline, please visit [Jigsaw Sensemaking Tools](https://github.com/Jigsaw-Code/sensemaking-tools).
 
