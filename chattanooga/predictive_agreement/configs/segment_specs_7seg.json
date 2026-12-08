@@ -1,0 +1,40 @@
+{
+  "segmentation_context": "Overlapping demographic segments from the Chattanooga Parks & Transportation Civic Dialogues across three dimensions: political party affiliation (Democrat, Independent, Republican), racial/ethnic identity (White, Non-White), and household income bracket (Lower-Income under $50,000, Higher-Income $50,000 or more). Excludes the small No-Car/Car Access split for robustness evaluation.",
+  "segments": [
+    {
+      "id": "seg_democrat",
+      "label": "Democrat",
+      "description": "Participants self-identifying as Democrats on the dialogue participant crosswalk."
+    },
+    {
+      "id": "seg_independent",
+      "label": "Independent",
+      "description": "Participants self-identifying as Independents or unaffiliated voters on the dialogue participant crosswalk."
+    },
+    {
+      "id": "seg_republican",
+      "label": "Republican",
+      "description": "Participants self-identifying as Republicans on the dialogue participant crosswalk."
+    },
+    {
+      "id": "seg_white",
+      "label": "White",
+      "description": "Participants identifying as White on the dialogue participant crosswalk."
+    },
+    {
+      "id": "seg_non_white",
+      "label": "Non-White",
+      "description": "Participants identifying with a non-White racial or ethnic group on the dialogue participant crosswalk."
+    },
+    {
+      "id": "seg_lower_income",
+      "label": "Lower-Income",
+      "description": "Participants reporting annual household income under $50,000 in the pre-deliberation survey."
+    },
+    {
+      "id": "seg_higher_income",
+      "label": "Higher-Income",
+      "description": "Participants reporting annual household income of $50,000 or more in the pre-deliberation survey."
+    }
+  ]
+}

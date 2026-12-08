@@ -1,0 +1,160 @@
+{
+  "additional_context": "Target jurisdiction: City of Chattanooga, Tennessee (municipal government; City Council Districts 1-9; governed by Chattanooga City Code and City Charter).\nComparable peer cities for external precedents and benchmarks: Knoxville, Huntsville, Mobile, Clarksville, Des Moines, Richmond.\nLocal administrative & data scope: Only use 311 service request logs when the proposal directly addresses municipal maintenance responsiveness or service complaints; do not force 311 complaint metrics onto proposals where service complaints are tangential.",
+  "data_commons": {
+    "place_name": "Chattanooga, Tennessee",
+    "place_dcid": "geoId/4714000"
+  },
+  "file_sources": {
+    "chattanooga_311_service_requests.csv": {
+      "description": "Municipal 311 service request log containing citizen complaints and city service requests (e.g., potholes, streetlights, trash removal, drainage, and parking). Refer to it in prose as \"the city's 311 records from November 2025 to July 2026\". Treat it as authoritative and do not add caveats about gaps or caps in monthly coverage, which the city has already explained.",
+      "source_url": "Chattanooga 311 data, November 2025 through July 2026"
+    },
+    "traffic_and_pedestrian_incidents.csv": {
+      "description": "Historical traffic incidents and accident log detailing motor vehicle collisions, pedestrian incidents, and road hazards.",
+      "source_url": "https://data.chattanooga.gov/datasets/CHATTGIS::pedstrian-involved-vehicle-incidents/about"
+    },
+    "police_incident_reports.csv": {
+      "description": "Police crime and incident logs documenting reported criminal offenses, public safety calls, and municipal code violations.",
+      "source_url": ""
+    },
+    "Transcript - Chattanooga City Council Business Meeting - 03_17_2026.txt": {
+      "description": "Official transcript of the Chattanooga City Council Business Meeting on March 17, 2026, containing citizen proposals, council proceedings, ordinances, and votes.",
+      "source_url": "https://www.youtube.com/watch?v=w6JNc_zXS8c"
+    },
+    "Transcript - Chattanooga City Council Business Meeting - 04_14_2026.txt": {
+      "description": "Official transcript of the Chattanooga City Council Business Meeting on April 14, 2026, containing citizen proposals, council proceedings, ordinances, and votes.",
+      "source_url": ""
+    },
+    "ChattanoogaCategorizedWithoutOtherTransportationPostsOnly_categorized_without_other_filtered.csv": {
+      "description": "Filtered citizen survey text and civic feedback posts focused exclusively on Transportation topics (e.g., transit, roads, buses, traffic). Context only: use it to understand what residents raise, but never cite it as evidence that the problem exists or how large it is.",
+      "source_url": ""
+    },
+    "ChattanoogaCategorizedWithoutOtherParksPostsOnly_categorized_without_other_filtered.csv": {
+      "description": "Filtered citizen survey text and civic feedback posts focused exclusively on Parks and Recreation topics. Context only: use it to understand what residents raise, but never cite it as evidence that the problem exists or how large it is.",
+      "source_url": ""
+    },
+    "chattanooga_fy2026_proposed_budget.pdf": {
+      "description": "This document contains the City of Chattanooga's proposed operating and capital budget for Fiscal Year 2026, as presented by Mayor Tim Kelly under the 'One Chattanooga' framework. It details comprehensive revenue and expense overviews, departmental financials, enterprise funds like stormwater and wastewater, and the capital improvements budget spanning 2026-2030. Research agents should consult this file to analyze municipal spending priorities, departmental resource allocations, capital project planning, and the legislative ordinances governing the city's public funds. For figures that also appear in `/data/chattanooga_fy2027_proposed_budget.pdf`, use that newer file instead.",
+      "source_url": "https://chattanooga.gov/sites/default/files/resources/FY2026-Original-Proposed-Operating-and-Capital-Budget_0.pdf"
+    },
+    "chattanooga_fy2027_proposed_budget.pdf": {
+      "description": "This document contains the City of Chattanooga's Proposed Operating and Capital Budget for Fiscal Year 2027, detailing projected revenues, departmental expenditures, and capital improvement plans. It covers key municipal areas such as general government operations, public safety, public works, enterprise funds (including wastewater and stormwater), and personnel allocations. Research agents should consult this file to analyze municipal funding priorities, evaluate capital project plans, or investigate departmental resource allocations for FY 2027. Refer to it in prose as \"the FY2027 proposed budget (name the section, e.g. the five-year capital plan in the FY2027 proposed budget)\".",
+      "source_url": "https://chattanooga.gov/sites/default/files/resources/FY2027-Final-Proposed-Operating-and-Capital-Budget.pdf"
+    },
+    "chattanooga_form_based_code_review_checklist.pdf": {
+      "description": "This document is the official Form-Based Code (FBC) Plan Review Checklist used by the City of Chattanooga for permitting properties within the Downtown FBC Zoning district under City Code Sec. 38-698, Article XVI. It outlines compliance requirements for lot parameters, building coverage, setbacks, building frontage, and adjacent zoning protections. Research agents should consult this checklist to understand the practical administrative requirements, spatial standards, and review processes applied to downtown development projects.",
+      "source_url": "https://chattanooga.gov/sites/default/files/2024-09/FBC_PLAN_REVIEW_CHECKLIST.pdf"
+    },
+    "chattanooga_zoning_ordinance_amendments_2026.pdf": {
+      "description": "This document contains approved and pending amendments to the City of Chattanooga Zoning Ordinance, updated through March 13, 2026. It details modifications across multiple articles, including updated definitions for flood-related erosion, basement structures, and protected zones within the Downtown Form-based Code. Research agents should consult this file to verify the most recent local land-use regulations and zoning definitions that may not yet be integrated into the quarterly Municode updates.",
+      "source_url": ""
+    },
+    "chattanooga_municipal_meetings_topics_and_transcripts.csv": {
+      "description": "This dataset contains structured transcripts, extracted quotes, and categorized topics from various Chattanooga municipal meetings, including Budget Sessions and Beer & Wrecker Board meetings. It covers key local governance issues such as public safety compensation, business licensing, towing regulations, and noise code enforcement. Research agents should consult this file to analyze public testimony, official deliberations, and community opinions regarding local regulatory enforcement and municipal resource allocation.",
+      "source_url": ""
+    },
+    "Audit1705StreetPaving.pdf": {
+      "description": "City of Chattanooga Office of Internal Audit report 17-05 on the street paving program, documenting lane-miles managed, annual repaving throughput, the resulting citywide repaving cycle length, pavement condition ratings, and deferred maintenance cost estimates. Research agents should consult this file for the authoritative figures behind Chattanooga's street resurfacing backlog.",
+      "source_url": "https://chattanooga.gov/sites/default/files/resources/Audit1705StreetPaving.pdf"
+    }
+  },
+  "tools": {
+    "chattanooga_neighborhood_associations_gis": {
+      "api": "https://pwgis.chattanooga.gov/server/rest/services/Neighborhoods/Neighborhood_Associations_View/FeatureServer/0/query?where=1=1&outFields=NAME,DISTRICT,COUNCIL_DISTRICT,ACRES&f=geojson",
+      "description": "Chattanooga GIS REST API endpoint providing GeoJSON boundaries for 137 official neighborhood associations and 9 City Council districts. Useful for resolving addresses, intersections, or GPS coordinates to their corresponding neighborhood and council district (e.g., for spatial joins or evaluating geographic distribution)."
+    }
+  },
+  "report_rubric": [
+    {
+      "id": "all_usefulness",
+      "section": "all",
+      "question": "Usefulness: Is the overall set of insights useful to understanding the proposal?"
+    },
+    {
+      "id": "all_cohesion",
+      "section": "all",
+      "question": "Cohesion: Is there an insight that feels out of place and not relevant to the proposal or the problem?",
+      "pass_if": "no"
+    },
+    {
+      "id": "all_anti_jargon",
+      "section": "all",
+      "question": "Anti-Jargon: Is the text free of bureaucratic jargon and easily understandable by a general audience (8th-grade level)?"
+    },
+    {
+      "id": "all_factuality",
+      "section": "all",
+      "question": "Factuality: Are all claims, data, and metrics traceable by an easily accessible, clickable citation?"
+    },
+    {
+      "id": "all_metric",
+      "section": "all",
+      "question": "Metric: is the metric framed with sufficient contextual details (e.g., exact time ranges, denominators, or geographic scope)?"
+    },
+    {
+      "id": "all_attribution",
+      "section": "all",
+      "question": "Attribution: is the metric being attributed correctly and not stretched to link completely separate occurances together?"
+    },
+    {
+      "id": "all_assertions",
+      "section": "all",
+      "question": "Assertions: Are the claims accurately presented as strong indicators or correlations rather than strict, definitive facts that guarantee an outcome?"
+    },
+    {
+      "id": "problem_definition_definition",
+      "section": "problem_definition",
+      "question": "Definition: Is there a clear problem being defined that is anchored to the proposal?"
+    },
+    {
+      "id": "problem_definition_logical_coherence",
+      "section": "problem_definition",
+      "question": "Logical Coherence: all supporting evidence bullets under Problem Definition directly and logically support the problem definition."
+    },
+    {
+      "id": "problem_definition_single_issue",
+      "section": "problem_definition",
+      "question": "Single issue: only one problem is being defined?"
+    },
+    {
+      "id": "problem_sizing_sizing",
+      "section": "problem_sizing",
+      "question": "Sizing: does it quantify the problem's scale or severity?"
+    },
+    {
+      "id": "resident_impact_impact",
+      "section": "resident_impact",
+      "question": "Impact: Does it directly connect the proposed solution to a tangible improvement in the daily lives of residents?"
+    },
+    {
+      "id": "recommendation_anchoring",
+      "section": "recommendation",
+      "question": "Anchoring: Does the recommendation directly and intuitively address the problem?"
+    },
+    {
+      "id": "recommendation_logical_coherence",
+      "section": "recommendation",
+      "question": "Logical Coherence: do all supporting evidence bullets under Recommendation directly and logically support the recommendation?"
+    },
+    {
+      "id": "reference_point_reference_point",
+      "section": "reference_point",
+      "question": "Reference Point: does the reference point brought up (i.e. peer city) actually help validate the problem or proposed solution?"
+    },
+    {
+      "id": "reference_point_framing",
+      "section": "reference_point",
+      "question": "Framing: is the precedent or example presented as a supportive learning opportunity, explicitly avoiding language that indicts the city's current performance or highlights a \"deficit\"?"
+    },
+    {
+      "id": "implementation_path_solution",
+      "section": "implementation_path",
+      "question": "Solution: Does it name the specific operational, programming, administrative, or legislative action required and the entity responsible for executing it without assuming available capacity or resource?"
+    },
+    {
+      "id": "cost_estimate_cost",
+      "section": "cost_estimate",
+      "question": "Cost: Does it identify the financial requirement (CapEx vs OpEx) and the potential funding source or vehicle based on provided evidence?"
+    }
+  ]
+}
